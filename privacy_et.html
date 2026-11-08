@@ -1,21 +1,50 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="et">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="index,follow">
-<meta name="description" content="Vairuok+ — Privaatsuspoliitika">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="index,follow" name="robots"/>
+<meta content="Vairuok+ — Privaatsuspoliitika" name="description"/>
 <title>Privaatsuspoliitika | Vairuok+</title>
 <style>
 :root{color-scheme:dark}*{box-sizing:border-box}body{background:#111719;color:#eef6f3;font:16px/1.68 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;max-width:870px;margin:auto;padding:28px 20px 75px}h1,h2{color:#79e6c7;line-height:1.3}h1{margin:0 0 7px;font-size:clamp(1.7rem,4vw,2.3rem)}h2{font-size:1.13rem;margin:27px 0 9px}p{margin:0 0 14px}a{color:#b0f4e0;overflow-wrap:anywhere}a:focus-visible{outline:2px solid #79e6c7;outline-offset:4px}.meta{color:#b8cbc5;font-size:0.91rem}.paper{margin-top:22px;background:#1b2524;border:1px solid #364a44;border-radius:18px;padding:22px 24px}.links{display:flex;gap:10px 22px;flex-wrap:wrap;margin-bottom:19px}.langs{display:flex;gap:7px;flex-wrap:wrap;margin:15px 0}.langs a{display:inline-block;padding:3px 8px;border:1px solid #50635e;border-radius:9px;text-decoration:none;font-size:0.85rem}.langs a[aria-current="page"]{background:#235e4b;border-color:#79e6c7;font-weight:700}.notice{border-left:3px solid #79e6c7;padding-left:12px;color:#cce8df;margin:0 0 16px}footer{margin-top:26px;color:#c1d5ce;font-size:0.9rem}@media(max-width:530px){.paper{padding:17px 16px}.langs a{font-size:0.82rem}}
+
+/* Clean globe and flag language selector */
+.tool-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:20px;position:relative}
+.tool-row .links{margin:0;align-items:center}
+.tool-row .links a{padding:7px 2px;text-decoration:none;font-weight:600}
+.tool-row .links a[aria-current="page"]{color:#7aebc9;border-bottom:2px solid #7aebc9}
+.language-picker{position:relative;min-width:0}
+.language-picker summary{list-style:none;cursor:pointer;user-select:none;display:flex;align-items:center;gap:8px;padding:9px 13px;border:1px solid #4c766b;border-radius:12px;background:linear-gradient(135deg,#223b36,#1c312d);font-weight:600;color:#d7fff1;box-shadow:0 2px 8px #0002}
+.language-picker summary::-webkit-details-marker{display:none}
+.language-picker summary:hover,.language-picker[open] summary{border-color:#8bebcf;background:#264b3f}
+.language-picker summary:focus-visible,.language-options a:focus-visible{outline:2px solid #79e6c7;outline-offset:3px}
+.language-picker .globe{font-size:1.13rem;line-height:1}
+.language-picker .current-flag{font-size:1.1rem;line-height:1}
+.language-picker .chevron{font-size:.7rem;margin-left:4px;opacity:.85}
+.language-options{position:absolute;z-index:20;right:0;top:calc(100% + 7px);width:min(245px,calc(100vw - 60px));background:#1c2e2b;border:1px solid #4d7368;border-radius:13px;padding:7px;box-shadow:0 15px 35px #0008;display:grid;gap:3px}
+.language-options a{display:flex;gap:11px;align-items:center;text-decoration:none;padding:10px 12px;border-radius:9px;color:#e5f9f3;font-size:.94rem;line-height:1.35}
+.language-options a .flag{font-size:1.16rem}
+.language-options a:hover{background:#2a4940}
+.language-options a[aria-current="page"]{background:#245846;color:#fff;font-weight:700}
+.publisher{margin:0 0 10px;font-size:.91rem;color:#c7e6da}
+@media(max-width:530px){.tool-row{gap:10px}.language-picker summary{padding:8px 10px}.tool-row .links{gap:12px}.publisher{font-size:.86rem}}
+
 </style>
 </head>
 <body>
 <header><h1>Vairuok+ · Privaatsuspoliitika</h1><p class="meta">Uuendatud: 2026-11-08 · Tugi: <a href="mailto:vairuokplus.support@gmail.com">vairuokplus.support@gmail.com</a></p></header>
 <main class="paper">
-<nav class="links" aria-label="Documents"><a href="privacy_et.html">Privaatsus</a><a href="terms_et.html">Tingimused</a></nav>
-<nav class="langs" aria-label="Language"><a href="privacy_lt.html" lang="lt">Lietuvių</a><a href="privacy_en.html" lang="en">English</a><a href="privacy_uk.html" lang="uk">Українська</a><a href="privacy_ru.html" lang="ru">Русский</a><a href="privacy_lv.html" lang="lv">Latviešu</a><a href="privacy_et.html" aria-current="page" lang="et">Eesti</a><a href="privacy_de.html" lang="de">Deutsch</a></nav>
-<section><h2>Rakenduse haldaja</h2><p>Vairuok+ on sõltumatu Androidi abirakendus autojuhtidele. Rakenduse eest vastutav avaldaja on märgitud Google Play rakenduse lehel. Privaatsusküsimustes kirjutage aadressile vairuokplus.support@gmail.com. Rakendus ei ole seotud kolmandate osapoolte sõidujagamisteenustega.</p></section>
+<p class="publisher">Avaldaja: <strong>Aurelijus Misevičius</strong></p>
+<div class="tool-row">
+<nav aria-label="Documents" class="links"><a aria-current="page" href="privacy_et.html">Privaatsus</a><a href="terms_et.html">Tingimused</a></nav>
+<details class="language-picker">
+<summary aria-label="Keel"><span aria-hidden="true" class="globe">🌐</span><span aria-hidden="true" class="current-flag">🇪🇪</span><span>Eesti</span><span aria-hidden="true" class="chevron">▼</span></summary>
+<nav aria-label="Keel" class="language-options"><a href="privacy_lt.html" lang="lt"><span aria-hidden="true" class="flag">🇱🇹</span><span>Lietuvių</span></a><a href="privacy_en.html" lang="en"><span aria-hidden="true" class="flag">🇬🇧</span><span>English</span></a><a href="privacy_uk.html" lang="uk"><span aria-hidden="true" class="flag">🇺🇦</span><span>Українська</span></a><a href="privacy_ru.html" lang="ru"><span aria-hidden="true" class="flag">🇷🇺</span><span>Русский</span></a><a href="privacy_lv.html" lang="lv"><span aria-hidden="true" class="flag">🇱🇻</span><span>Latviešu</span></a><a aria-current="page" href="privacy_et.html" lang="et"><span aria-hidden="true" class="flag">🇪🇪</span><span>Eesti</span></a><a href="privacy_de.html" lang="de"><span aria-hidden="true" class="flag">🇩🇪</span><span>Deutsch</span></a></nav>
+</details>
+</div><p class="notice">Teave viie tasuta katse ja tasulise tellimuse kohta kehtib üksnes siis, kui see funktsioon on rakenduses sisse lülitatud. Google Play kuvab kehtiva hinna ja tingimused enne ostu.</p>
+<section><h2>Rakenduse haldaja</h2><p>Vairuok+ on sõltumatu Androidi abirakendus autojuhtidele. Rakenduse avaldaja on Aurelijus Misevičius. Privaatsusküsimustes kirjutage aadressile vairuokplus.support@gmail.com. Rakendus ei ole seotud kolmandate osapoolte sõidujagamisteenustega.</p></section>
 <section><h2>Ekraanisisu lugemine Accessibility abil</h2><p>Ainult pärast teie eraldi selgesõnalist nõusolekut ja Androidi luba analüüsib Accessibility teenus toetatud juhirakenduse akna teksti- ja ligipääsetavuselemente. Nende põhjal eraldatakse pakkumise hind, teekond reisijani, sõidu pikkus ja ajad, et hinnata tulu pärast kütuse- või energiakulu. Tehniliselt võib teenus ajutiselt näha ka muud samas aknas kuvatavat teksti, kuid ei salvesta püsivalt kogu ekraaniteksti, reisijate nimesid ega aadresse. OCR-i, ekraanisalvestust ega kuvatõmmiseid ei kasutata.</p></section>
 <section><h2>Seadmesse salvestatavad andmed</h2><p>Rakenduse kohalikus salvestusruumis hoitakse sõiduki ja kütuse seadeid, keelevalikut, hindamispiire, Accessibility nõusoleku olekut, diagnostika olekuid ja loendureid, viie tasuta katse loendurit ning pakkumise arvväärtuste lühikest pseudonüümitud sõrmejälge topeltarvestuse vältimiseks. Pakkumisi töödeldakse seadmes. Eraldi Vairuok+ kontot pole vaja ning reklaamiprofiile ei looda.</p></section>
 <section><h2>Maksed ja kolmandad osapooled</h2><p>Tellimusi, prooviperioode ja makseid haldab Google Play. Google Play Billingu kaudu saab rakendus toote andmed, ostu oleku ja ostutõendi, mida kasutatakse juurdepääsu kontrollimiseks, kuid mitte maksekaardi numbrit. Praeguses testkoodis pole eraldi Vairuok+ ostude kontrollimise serverit. Enne sellise serveri kasutuselevõttu ja sinna andmete saatmist uuendatakse seda poliitikat. Google töötleb enda andmeid oma privaatsuspoliitika järgi.</p></section>

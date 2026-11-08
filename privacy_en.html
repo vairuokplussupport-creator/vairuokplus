@@ -1,21 +1,50 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="index,follow">
-<meta name="description" content="Vairuok+ — Privacy Policy">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="index,follow" name="robots"/>
+<meta content="Vairuok+ — Privacy Policy" name="description"/>
 <title>Privacy Policy | Vairuok+</title>
 <style>
 :root{color-scheme:dark}*{box-sizing:border-box}body{background:#111719;color:#eef6f3;font:16px/1.68 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;max-width:870px;margin:auto;padding:28px 20px 75px}h1,h2{color:#79e6c7;line-height:1.3}h1{margin:0 0 7px;font-size:clamp(1.7rem,4vw,2.3rem)}h2{font-size:1.13rem;margin:27px 0 9px}p{margin:0 0 14px}a{color:#b0f4e0;overflow-wrap:anywhere}a:focus-visible{outline:2px solid #79e6c7;outline-offset:4px}.meta{color:#b8cbc5;font-size:0.91rem}.paper{margin-top:22px;background:#1b2524;border:1px solid #364a44;border-radius:18px;padding:22px 24px}.links{display:flex;gap:10px 22px;flex-wrap:wrap;margin-bottom:19px}.langs{display:flex;gap:7px;flex-wrap:wrap;margin:15px 0}.langs a{display:inline-block;padding:3px 8px;border:1px solid #50635e;border-radius:9px;text-decoration:none;font-size:0.85rem}.langs a[aria-current="page"]{background:#235e4b;border-color:#79e6c7;font-weight:700}.notice{border-left:3px solid #79e6c7;padding-left:12px;color:#cce8df;margin:0 0 16px}footer{margin-top:26px;color:#c1d5ce;font-size:0.9rem}@media(max-width:530px){.paper{padding:17px 16px}.langs a{font-size:0.82rem}}
+
+/* Clean globe and flag language selector */
+.tool-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:20px;position:relative}
+.tool-row .links{margin:0;align-items:center}
+.tool-row .links a{padding:7px 2px;text-decoration:none;font-weight:600}
+.tool-row .links a[aria-current="page"]{color:#7aebc9;border-bottom:2px solid #7aebc9}
+.language-picker{position:relative;min-width:0}
+.language-picker summary{list-style:none;cursor:pointer;user-select:none;display:flex;align-items:center;gap:8px;padding:9px 13px;border:1px solid #4c766b;border-radius:12px;background:linear-gradient(135deg,#223b36,#1c312d);font-weight:600;color:#d7fff1;box-shadow:0 2px 8px #0002}
+.language-picker summary::-webkit-details-marker{display:none}
+.language-picker summary:hover,.language-picker[open] summary{border-color:#8bebcf;background:#264b3f}
+.language-picker summary:focus-visible,.language-options a:focus-visible{outline:2px solid #79e6c7;outline-offset:3px}
+.language-picker .globe{font-size:1.13rem;line-height:1}
+.language-picker .current-flag{font-size:1.1rem;line-height:1}
+.language-picker .chevron{font-size:.7rem;margin-left:4px;opacity:.85}
+.language-options{position:absolute;z-index:20;right:0;top:calc(100% + 7px);width:min(245px,calc(100vw - 60px));background:#1c2e2b;border:1px solid #4d7368;border-radius:13px;padding:7px;box-shadow:0 15px 35px #0008;display:grid;gap:3px}
+.language-options a{display:flex;gap:11px;align-items:center;text-decoration:none;padding:10px 12px;border-radius:9px;color:#e5f9f3;font-size:.94rem;line-height:1.35}
+.language-options a .flag{font-size:1.16rem}
+.language-options a:hover{background:#2a4940}
+.language-options a[aria-current="page"]{background:#245846;color:#fff;font-weight:700}
+.publisher{margin:0 0 10px;font-size:.91rem;color:#c7e6da}
+@media(max-width:530px){.tool-row{gap:10px}.language-picker summary{padding:8px 10px}.tool-row .links{gap:12px}.publisher{font-size:.86rem}}
+
 </style>
 </head>
 <body>
 <header><h1>Vairuok+ · Privacy Policy</h1><p class="meta">Last updated: 2026-11-08 · Support: <a href="mailto:vairuokplus.support@gmail.com">vairuokplus.support@gmail.com</a></p></header>
 <main class="paper">
-<nav class="links" aria-label="Documents"><a href="privacy_en.html">Privacy</a><a href="terms_en.html">Terms</a></nav>
-<nav class="langs" aria-label="Language"><a href="privacy_lt.html" lang="lt">Lietuvių</a><a href="privacy_en.html" aria-current="page" lang="en">English</a><a href="privacy_uk.html" lang="uk">Українська</a><a href="privacy_ru.html" lang="ru">Русский</a><a href="privacy_lv.html" lang="lv">Latviešu</a><a href="privacy_et.html" lang="et">Eesti</a><a href="privacy_de.html" lang="de">Deutsch</a></nav>
-<section><h2>Who operates the app</h2><p>Vairuok+ is an independent Android driver assistance app. The publisher responsible for the app is identified on its Google Play listing. For privacy questions, contact vairuokplus.support@gmail.com. Vairuok+ is not affiliated with or endorsed by third-party ride-hailing platforms.</p></section>
+<p class="publisher">Publisher: <strong>Aurelijus Misevičius</strong></p>
+<div class="tool-row">
+<nav aria-label="Documents" class="links"><a aria-current="page" href="privacy_en.html">Privacy</a><a href="terms_en.html">Terms</a></nav>
+<details class="language-picker">
+<summary aria-label="Language"><span aria-hidden="true" class="globe">🌐</span><span aria-hidden="true" class="current-flag">🇬🇧</span><span>English</span><span aria-hidden="true" class="chevron">▼</span></summary>
+<nav aria-label="Language" class="language-options"><a href="privacy_lt.html" lang="lt"><span aria-hidden="true" class="flag">🇱🇹</span><span>Lietuvių</span></a><a aria-current="page" href="privacy_en.html" lang="en"><span aria-hidden="true" class="flag">🇬🇧</span><span>English</span></a><a href="privacy_uk.html" lang="uk"><span aria-hidden="true" class="flag">🇺🇦</span><span>Українська</span></a><a href="privacy_ru.html" lang="ru"><span aria-hidden="true" class="flag">🇷🇺</span><span>Русский</span></a><a href="privacy_lv.html" lang="lv"><span aria-hidden="true" class="flag">🇱🇻</span><span>Latviešu</span></a><a href="privacy_et.html" lang="et"><span aria-hidden="true" class="flag">🇪🇪</span><span>Eesti</span></a><a href="privacy_de.html" lang="de"><span aria-hidden="true" class="flag">🇩🇪</span><span>Deutsch</span></a></nav>
+</details>
+</div><p class="notice">Information about five free attempts and paid subscriptions applies only when that feature is enabled in the app. Google Play displays the applicable price and terms before purchase.</p>
+<section><h2>Who operates the app</h2><p>Vairuok+ is an independent Android driver assistance app. The app publisher is Aurelijus Misevičius. For privacy questions, contact vairuokplus.support@gmail.com. Vairuok+ is not affiliated with or endorsed by third-party ride-hailing platforms.</p></section>
 <section><h2>Accessibility screen reading</h2><p>Only after your separate, explicit consent and Android system authorization, the Accessibility service examines text and accessibility elements in a supported driver app window. It extracts offer price, pickup distance, ride distance and time figures to estimate earnings after fuel or energy costs. The service may technically encounter other text visible in that window temporarily, but does not persistently store full screen text, passenger names or addresses. It does not use OCR, screen recordings or screenshots.</p></section>
 <section><h2>Data stored on the device</h2><p>App-local storage holds vehicle and fuel settings, language choice, rating thresholds, Accessibility consent status, diagnostic status and counters, a five-free-attempt counter, and a short pseudonymous fingerprint of numerical offer values used to avoid double counting. Offer information is processed on the device. The app does not currently require a separate Vairuok+ account and does not build advertising profiles.</p></section>
 <section><h2>Payments and third parties</h2><p>Google Play handles subscriptions, trial offers and payments. Via Google Play Billing, the app receives product information, purchase status and purchase tokens needed to determine access. The app does not receive payment-card numbers. The current test code does not operate a separate Vairuok+ purchase-verification server; this notice will be updated before any such server starts receiving data. Google handles its own data under its privacy policy.</p></section>

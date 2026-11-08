@@ -1,20 +1,49 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="uk">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="index,follow">
-<meta name="description" content="Vairuok+ — Умови використання">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="index,follow" name="robots"/>
+<meta content="Vairuok+ — Умови використання" name="description"/>
 <title>Умови використання | Vairuok+</title>
 <style>
 :root{color-scheme:dark}*{box-sizing:border-box}body{background:#111719;color:#eef6f3;font:16px/1.68 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;max-width:870px;margin:auto;padding:28px 20px 75px}h1,h2{color:#79e6c7;line-height:1.3}h1{margin:0 0 7px;font-size:clamp(1.7rem,4vw,2.3rem)}h2{font-size:1.13rem;margin:27px 0 9px}p{margin:0 0 14px}a{color:#b0f4e0;overflow-wrap:anywhere}a:focus-visible{outline:2px solid #79e6c7;outline-offset:4px}.meta{color:#b8cbc5;font-size:0.91rem}.paper{margin-top:22px;background:#1b2524;border:1px solid #364a44;border-radius:18px;padding:22px 24px}.links{display:flex;gap:10px 22px;flex-wrap:wrap;margin-bottom:19px}.langs{display:flex;gap:7px;flex-wrap:wrap;margin:15px 0}.langs a{display:inline-block;padding:3px 8px;border:1px solid #50635e;border-radius:9px;text-decoration:none;font-size:0.85rem}.langs a[aria-current="page"]{background:#235e4b;border-color:#79e6c7;font-weight:700}.notice{border-left:3px solid #79e6c7;padding-left:12px;color:#cce8df;margin:0 0 16px}footer{margin-top:26px;color:#c1d5ce;font-size:0.9rem}@media(max-width:530px){.paper{padding:17px 16px}.langs a{font-size:0.82rem}}
+
+/* Clean globe and flag language selector */
+.tool-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:20px;position:relative}
+.tool-row .links{margin:0;align-items:center}
+.tool-row .links a{padding:7px 2px;text-decoration:none;font-weight:600}
+.tool-row .links a[aria-current="page"]{color:#7aebc9;border-bottom:2px solid #7aebc9}
+.language-picker{position:relative;min-width:0}
+.language-picker summary{list-style:none;cursor:pointer;user-select:none;display:flex;align-items:center;gap:8px;padding:9px 13px;border:1px solid #4c766b;border-radius:12px;background:linear-gradient(135deg,#223b36,#1c312d);font-weight:600;color:#d7fff1;box-shadow:0 2px 8px #0002}
+.language-picker summary::-webkit-details-marker{display:none}
+.language-picker summary:hover,.language-picker[open] summary{border-color:#8bebcf;background:#264b3f}
+.language-picker summary:focus-visible,.language-options a:focus-visible{outline:2px solid #79e6c7;outline-offset:3px}
+.language-picker .globe{font-size:1.13rem;line-height:1}
+.language-picker .current-flag{font-size:1.1rem;line-height:1}
+.language-picker .chevron{font-size:.7rem;margin-left:4px;opacity:.85}
+.language-options{position:absolute;z-index:20;right:0;top:calc(100% + 7px);width:min(245px,calc(100vw - 60px));background:#1c2e2b;border:1px solid #4d7368;border-radius:13px;padding:7px;box-shadow:0 15px 35px #0008;display:grid;gap:3px}
+.language-options a{display:flex;gap:11px;align-items:center;text-decoration:none;padding:10px 12px;border-radius:9px;color:#e5f9f3;font-size:.94rem;line-height:1.35}
+.language-options a .flag{font-size:1.16rem}
+.language-options a:hover{background:#2a4940}
+.language-options a[aria-current="page"]{background:#245846;color:#fff;font-weight:700}
+.publisher{margin:0 0 10px;font-size:.91rem;color:#c7e6da}
+@media(max-width:530px){.tool-row{gap:10px}.language-picker summary{padding:8px 10px}.tool-row .links{gap:12px}.publisher{font-size:.86rem}}
+
 </style>
 </head>
 <body>
 <header><h1>Vairuok+ · Умови використання</h1><p class="meta">Оновлено: 2026-11-08 · Підтримка: <a href="mailto:vairuokplus.support@gmail.com">vairuokplus.support@gmail.com</a></p></header>
 <main class="paper">
-<nav class="links" aria-label="Documents"><a href="privacy_uk.html">Конфіденційність</a><a href="terms_uk.html">Умови</a></nav>
-<nav class="langs" aria-label="Language"><a href="terms_lt.html" lang="lt">Lietuvių</a><a href="terms_en.html" lang="en">English</a><a href="terms_uk.html" aria-current="page" lang="uk">Українська</a><a href="terms_ru.html" lang="ru">Русский</a><a href="terms_lv.html" lang="lv">Latviešu</a><a href="terms_et.html" lang="et">Eesti</a><a href="terms_de.html" lang="de">Deutsch</a></nav>
+<p class="publisher">Видавець: <strong>Aurelijus Misevičius</strong></p>
+<div class="tool-row">
+<nav aria-label="Documents" class="links"><a href="privacy_uk.html">Приватність</a><a aria-current="page" href="terms_uk.html">Умови</a></nav>
+<details class="language-picker">
+<summary aria-label="Мова"><span aria-hidden="true" class="globe">🌐</span><span aria-hidden="true" class="current-flag">🇺🇦</span><span>Українська</span><span aria-hidden="true" class="chevron">▼</span></summary>
+<nav aria-label="Мова" class="language-options"><a href="terms_lt.html" lang="lt"><span aria-hidden="true" class="flag">🇱🇹</span><span>Lietuvių</span></a><a href="terms_en.html" lang="en"><span aria-hidden="true" class="flag">🇬🇧</span><span>English</span></a><a aria-current="page" href="terms_uk.html" lang="uk"><span aria-hidden="true" class="flag">🇺🇦</span><span>Українська</span></a><a href="terms_ru.html" lang="ru"><span aria-hidden="true" class="flag">🇷🇺</span><span>Русский</span></a><a href="terms_lv.html" lang="lv"><span aria-hidden="true" class="flag">🇱🇻</span><span>Latviešu</span></a><a href="terms_et.html" lang="et"><span aria-hidden="true" class="flag">🇪🇪</span><span>Eesti</span></a><a href="terms_de.html" lang="de"><span aria-hidden="true" class="flag">🇩🇪</span><span>Deutsch</span></a></nav>
+</details>
+</div><p class="notice">Відомості про п’ять безкоштовних спроб і платну підписку застосовуються лише після ввімкнення цієї функції в застосунку. Перед оплатою Google Play показує актуальну ціну й умови.</p>
 <section><h2>Послуга та відповідальність</h2><p>Vairuok+ — незалежний помічник водія. На основі чисел у пропозиціях поїздок і ваших даних про витрати пального чи енергії застосунок приблизно оцінює вигідність замовлення. Результат не гарантує доходу та не є фінансовою консультацією. Водій сам ухвалює рішення і має дотримуватися правил безпеки руху. Vairuok+ не пов’язаний зі сторонніми платформами перевезень.</p></section>
 <section><h2>П’ять безкоштовних спроб</h2><p>До оформлення підписки доступні п’ять безкоштовних автоматичних аналізів реальних пропозицій. Спроба зараховується, коли показано картку аналізу реальної пропозиції. Демонстраційна картка не враховується. Повторний показ тієї самої пропозиції протягом короткого часу може вважатися однією спробою. Лічильник у цій версії зберігається на пристрої.</p></section>
 <section><h2>Підписка Premium та ціна</h2><p>Після вичерпання безкоштовних спроб для необмеженого автоматичного аналізу потрібна активна підписка Vairuok+ Premium. Запланована ціна для Литви — 6,99 € на місяць. Точну ціну та валюту показує вікно оплати Google Play. Підписка автоматично поновлюється щомісяця до скасування.</p></section>
